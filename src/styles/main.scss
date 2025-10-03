@@ -1,0 +1,106 @@
+@import "./variables";
+@import "./mixins";
+@import "./global";
+
+
+
+/* Page background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #b9babc; /* light grey page background */
+    color: #333;
+  }
+  
+  /* Navbar section */
+  .nav {
+   
+    padding: 1rem;
+    text-align: center;
+  
+    .btn {
+      background: #fff;
+      color: #346fa3;
+      border: none;
+      font-weight: bold;
+    }
+  }
+  
+  /* Hero section */
+  .hero {
+    background: linear-gradient(120deg, #675656, #346fa3);
+    padding: 4rem 2rem;
+    text-align: center;
+    color: #fff;
+  
+    h1 {
+      font-size: 2.5rem;
+      margin-top: 1rem;
+    }
+  
+    p {
+      font-size: 1.2rem;
+      color: #e4efef;
+    }
+  
+    .btn {
+      background-color: #346fa3;
+      color: #fff;
+      padding: 0.7rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 1rem;
+      display: inline-block;
+    }
+  
+    .btn:hover {
+      background-color: #2c5785;
+    }
+  }
+  
+  /* About section */
+  .about {
+    background-color: #ffffff; /* white */
+    padding: 3rem 2rem;
+    text-align: center;
+   font-family: monospace;
+  }
+  
+  /* Projects section */
+  .projects {
+    background-color: #f1f7fd; /* soft blue */
+    padding: 3rem 2rem;
+    text-align: center;
+    font-family: monospace;
+  
+    .project-card {
+      margin: 1rem;
+      background-color: #e4efef;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease-in-out;
+      
+  
+      &:hover {
+        transform: translateY(-5px);
+      }
+    }
+  }
+  
+  /* Contact section */
+  .contact {
+    // background-color: #569bd6; /* blue */
+    color: #000000;
+    padding: 3rem 2rem;
+    text-align: center;
+  
+    a {
+      color: #675516;
+      text-decoration: underline;
+    }
+  }
+  
+  .bi{
+    font-size: 1.4rem;
+    color: #898e93;
+  }
